@@ -8,3 +8,4 @@ In game variables can be tracked on this wiki.
 |camper-fcc|Hunter of Bugs|0|1|
 |ArielLeslie| |0|0|
 |Tchoukoualeu|Hunter of Bugs|1|0|
+|BenGitter||0|0|
