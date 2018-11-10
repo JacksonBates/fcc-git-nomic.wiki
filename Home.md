@@ -2,9 +2,9 @@ Welcome to the fcc-git-nomic wiki!
 
 In game variables can be tracked on this wiki.
 
-| Player | Stickers |Bugs|
-|--------|----------|----|
-| JacksonBates | 2 |0|
-|camper-fcc|0|1|
-|ArielLeslie|0|0|
-|Tchoukoualeu|1|0|
+| Player | Titles|Stickers |Bugs|
+|--------|-------|--------|----|
+| JacksonBates || 3 |0|
+|camper-fcc|Hunter of Bugs|0|1|
+|ArielLeslie| |0|0|
+|Tchoukoualeu|Hunter of Bugs|1|0|
