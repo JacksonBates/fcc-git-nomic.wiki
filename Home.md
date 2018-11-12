@@ -9,3 +9,4 @@ In game variables can be tracked on this wiki.
 |ArielLeslie| |0|0|
 |Tchoukoualeu|Hunter of Bugs|1|0|
 |BenGitter||0|0|
+|Chemsmith|Hunter of Bugs|0|0|
