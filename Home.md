@@ -4,7 +4,7 @@ In game variables can be tracked on this wiki.
 
 | Player | Titles|Stickers |Bugs|
 |--------|-------|--------|----|
-| JacksonBates || 3 |0|
+| JacksonBates || 4 |0|
 |camper-fcc|Hunter of Bugs|1|2|
 |ArielLeslie| |0|0|
 |Tchoukoualeu|Hunter of Bugs|1|0|
