@@ -10,5 +10,5 @@ In game variables can be tracked on this wiki.
 |Tchoukoualeu|Hunter of Bugs|1|0|
 |BenGitter||0|0|
 |Chemsmith|Hunter of Bugs|0|0|
-|Mohamedeliwa||0|1|
+|Mohamedeliwa||0|2|
 |Mikagrubinen ||0|0|
