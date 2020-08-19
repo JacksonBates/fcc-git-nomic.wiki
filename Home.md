@@ -12,3 +12,4 @@ In game variables can be tracked on this wiki.
 |Chemsmith|Hunter of Bugs|0|0|
 |Mohamedeliwa|Bug Master|0|2|
 |Mikagrubinen ||0|1|
+|ltnKoen | |1|0|
